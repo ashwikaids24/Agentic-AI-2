@@ -1,0 +1,37 @@
+[
+  {
+    "id": "guideline-budget-priorities",
+    "title": "Budget and purchasing guidance",
+    "source": "College Event Planning Guidelines (sample)",
+    "tags": ["budget", "cost", "purchasing", "optional", "safety"],
+    "text": "Keep the proposed event within the organizer's stated budget. Protect required safety, accessibility, and venue costs first. When a budget is exceeded, compare eligible lower-cost venues, then reduce optional decorations, audiovisual add-ons, and catering extras in that order. Never remove a safety requirement to meet the budget. List omitted items and explain the trade-off."
+  },
+  {
+    "id": "guideline-lead-time",
+    "title": "Submission lead time",
+    "source": "College Event Planning Guidelines (sample)",
+    "tags": ["date", "lead time", "approval", "booking"],
+    "text": "Submit event proposals at least 14 calendar days before the event date so faculty and facilities staff can review the plan. A request submitted with less than 14 days' notice requires an explicit exception and must not be treated as automatically approved."
+  },
+  {
+    "id": "guideline-no-alcohol",
+    "title": "Prohibited items",
+    "source": "College Event Planning Guidelines (sample)",
+    "tags": ["alcohol", "prohibited", "policy"],
+    "text": "Alcohol, tobacco, and controlled substances are prohibited at college-sponsored events and in college venues."
+  },
+  {
+    "id": "guideline-sound-hours",
+    "title": "Sound and event hours",
+    "source": "College Event Planning Guidelines (sample)",
+    "tags": ["sound", "noise", "hours", "outdoor"],
+    "text": "Amplified sound must end by 9:00 PM. Events in outdoor spaces must include a weather contingency and a responsible organizer who can coordinate a move or cancellation."
+  },
+  {
+    "id": "guideline-accessibility",
+    "title": "Accessibility and safety",
+    "source": "College Event Planning Guidelines (sample)",
+    "tags": ["accessibility", "safety", "security", "attendees"],
+    "text": "Event organizers must preserve accessible routes and seating. Events with more than 100 attendees require at least one event security staff member per 100 attendees, rounded up. Do not reduce required security staffing to satisfy a budget."
+  }
+]

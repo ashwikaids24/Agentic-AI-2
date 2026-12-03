@@ -1,0 +1,69 @@
+{
+  "name": "College Event Assistant - request and faculty decision log",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "college-event-request",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "event-request-webhook",
+      "name": "Register event request",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [260, 200],
+      "webhookId": "college-event-request"
+    },
+    {
+      "parameters": {
+        "jsCode": "const body = $json.body ?? $json; return [{ json: { event_type: 'request', event_id: body.event_id, received_at: new Date().toISOString(), request: body.request, proposal: body.proposal } }];"
+      },
+      "id": "request-audit-record",
+      "name": "Record request",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [500, 200]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "college-event-decision",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "event-decision-webhook",
+      "name": "Store faculty decision",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [260, 420],
+      "webhookId": "college-event-decision"
+    },
+    {
+      "parameters": {
+        "jsCode": "const body = $json.body ?? $json; return [{ json: { event_type: 'decision', event_id: body.event_id, faculty_name: body.faculty_name, decision: body.decision, comment: body.comment ?? '', decided_at: body.decided_at ?? new Date().toISOString() } }];"
+      },
+      "id": "decision-audit-record",
+      "name": "Record faculty decision",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [500, 420]
+    }
+  ],
+  "connections": {
+    "Register event request": {
+      "main": [[{"node": "Record request", "type": "main", "index": 0}]]
+    },
+    "Store faculty decision": {
+      "main": [[{"node": "Record faculty decision", "type": "main", "index": 0}]]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveDataSuccessExecution": "all"
+  },
+  "versionId": "5a2e3c70-699c-4c67-bcb9-44f81fd539c1",
+  "meta": {"templateCredsSetupCompleted": true},
+  "tags": []
+}

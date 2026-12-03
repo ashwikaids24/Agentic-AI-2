@@ -1,0 +1,9 @@
+{
+  "currency": "INR",
+  "items": [
+    {"id": "catering", "name": "Catering", "unit": "person", "unit_cost": 220, "optional": true},
+    {"id": "av", "name": "AV equipment", "unit": "event", "unit_cost": 3500, "optional": true},
+    {"id": "decorations", "name": "Decorations", "unit": "event", "unit_cost": 2500, "optional": true},
+    {"id": "security", "name": "Security staff", "unit": "staff member", "unit_cost": 1800, "optional": false}
+  ]
+}

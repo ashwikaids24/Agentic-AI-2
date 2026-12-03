@@ -1,0 +1,29 @@
+[
+  {
+    "id": "venue-campus-hall",
+    "name": "Campus Hall",
+    "capacity": 200,
+    "fee": 12000,
+    "allowed_event_types": ["academic", "social", "cultural", "fundraising"],
+    "features": ["indoor", "accessible seating", "built-in projector"],
+    "rules": ["Amplified sound ends by 9:00 PM", "No alcohol or tobacco"]
+  },
+  {
+    "id": "venue-seminar-room",
+    "name": "Seminar Room",
+    "capacity": 80,
+    "fee": 4500,
+    "allowed_event_types": ["academic", "social", "fundraising"],
+    "features": ["indoor", "accessible seating", "built-in projector"],
+    "rules": ["Amplified sound ends by 9:00 PM", "No alcohol or tobacco"]
+  },
+  {
+    "id": "venue-outdoor-quad",
+    "name": "Outdoor Quad",
+    "capacity": 300,
+    "fee": 7000,
+    "allowed_event_types": ["academic", "social", "cultural", "fundraising"],
+    "features": ["outdoor", "accessible routes"],
+    "rules": ["Amplified sound ends by 9:00 PM", "No alcohol or tobacco", "Weather contingency required"]
+  }
+]
