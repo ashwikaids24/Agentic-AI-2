@@ -32,7 +32,12 @@ try:
     else:
         raise RuntimeError("The A2A policy reviewer did not become ready.")
     subprocess.run(
-        [sys.executable, "-m", "streamlit", "run", "app.py"],
+        [
+            sys.executable, "-m", "streamlit", "run", "app.py",
+            "--server.headless=true",
+            "--server.port=8501",
+            "--browser.gatherUsageStats=false",
+        ],
         cwd=str(ROOT),
         check=False,
     )
